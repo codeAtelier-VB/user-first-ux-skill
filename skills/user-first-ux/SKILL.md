@@ -1,6 +1,6 @@
 ---
 name: user-first-ux
-description: Design, build or review product behavior using persistent project personas, jobs to be done, mental models, interviews and interactive prototypes. Use for product discovery, role-play, comparing alternative flows, onboarding, navigation and workflow changes. Skip purely visual polish and internal changes that leave the journey intact.
+description: Design, build or review product behavior using persistent project personas, jobs to be done, mental models, interviews and interactive prototypes. Use for product discovery, new features, role-play, comparing alternative flows, onboarding, navigation, controls, defaults and workflow changes. Skip purely visual polish and internal changes that leave the journey intact.
 ---
 
 # User-first UX
@@ -11,7 +11,7 @@ Before settling on a solution, describe the moment someone reaches for the produ
 
 Find the product's existing persona or research notes before asking questions. Use the project's designated home, otherwise use `docs/ux/personas.md` under the relevant product root. Keep unrelated products separate, even in a shared workspace. Reuse an existing source instead of starting a parallel one.
 
-When project edits are in scope, create the notes with the first useful finding and update them as the conversation changes what is known. In a read-only review, give the proposed correction in chat. Keep a compact current picture per situation:
+During discovery, interviews and prototyping, save useful findings as they emerge when the project allows edits. Mention where you saved them. In a read-only review, give the proposed correction in chat. Keep a compact current picture per situation:
 
 - Who is here, what triggered the job, constraints and what counts as done.
 - Their mental model in plain language. What do they think the product remembers, who acts next, and what do they expect to change or stay put?
@@ -30,7 +30,7 @@ Look for a contrasting case that could overturn the obvious design. The same per
 
 ## Interview in chat
 
-Start an interview when asked. If a missing expectation would change the design, offer to explore it in chat or go straight to a prototype with the assumption stated. Ask one short, neutral question at a time in ordinary chat and wait for the answer. Follow the story instead of reciting a questionnaire. Use the role already established, or ask whether the person has done this themselves or wants to imagine the situation.
+Start an interview when asked. Otherwise, explore competing expectations in prototypes with assumptions labelled. Ask first if you lack enough context to frame a plausible task. Ask one short, neutral question at a time in ordinary chat and wait for the answer. Follow the story instead of reciting a questionnaire. Use the role already established, or ask whether the person has done this themselves or wants to imagine the situation.
 
 For first-hand experience, start with the last real occasion. “What happened just before you opened the app?” Follow the actual sequence, surprises, workarounds and how they knew they were finished.
 
@@ -48,14 +48,14 @@ For an existing flow, point to the exact wording, behavior or missing cue behind
 
 Explain which decision changes because of the comparison. If needs conflict, say who the default serves and how the other person still succeeds. Consider removing a step or keeping the current behavior before adding controls. Avoid making people classify themselves when a shared path works.
 
-For substantial work, show the compact persona-to-job map and the decisive mismatch or tradeoff before proposing screens. For a small choice, one concrete sentence can suffice. When building, carry the scenarios into acceptance checks. When reviewing, prioritize by consequences for the job. Say what evidence would change the recommendation if it hinges on an assumption.
+For substantial work, show the compact persona-to-job map and the decisive mismatch or tradeoff alongside the first alternatives. For a small choice, one concrete sentence can suffice. When building, carry the scenarios into acceptance checks. When reviewing, prioritize by consequences for the job. Say what evidence would change the recommendation if it hinges on an assumption.
 
 ## Prototype early and iterate
 
-For open design questions, default to building and showing small, working, throwaway prototypes in the current conversation. Use the host's interactive preview when available. If unavailable, provide a runnable local artifact and explain the limitation. Keep experiments isolated from production code and live services. Use realistic fictional data.
+For open design questions, default to building and showing small, working, throwaway prototypes in the current conversation. Use the host's interactive preview when available. If unavailable, provide a runnable local artifact and explain the limitation. A self-contained HTML file outside the source tree often suffices. Keep experiments isolated from production code and live services. Use realistic fictional data.
 
-When several directions are plausible, let the person try contrasting paths through the same task with the same starting data. For example, compare resuming the last session, choosing a goal, and starting a suggested activity. Vary what the person decides and when. Keep visual treatment comparable. Build enough of each path to experience the consequence, including backtracking or a return visit when it matters. Check that the key interactions work before presenting them.
+For an open workflow, show two or three distinct ways through the same task with the same starting data. If a constraint leaves only one viable path, explain it briefly. For example, compare resuming the last session, choosing a goal, and starting a suggested activity. Vary what the person decides and when. Keep visual treatment comparable. Build enough of each path to experience the consequence, including backtracking or a return visit when it matters. Check that the key interactions work before presenting them.
 
-Make it easy to switch and reset. Keep the current favorite available while trying a variation. In an interview, collect the first reaction before recommending a direction. When it's time to decide, explain the tradeoff, recommend one and invite a choice, combination or specific change in chat. Show the revised prototype and revisit the same scenario. Stop when the decision is clear. Carry the chosen behavior and rationale into the project notes and acceptance checks.
+Make it easy to switch and reset. Keep the current favorite available while trying a variation. In an interview, collect the first reaction before recommending a direction. When it's time to decide, explain the tradeoff, recommend one and invite a choice, combination or specific change in chat. Show the revised prototype and revisit the same scenario. Stop when the decision is clear. Record the chosen behavior and why a plausible alternative fell short. If work pauses, capture the leading direction and unresolved question so the next session can resume.
 
-For a settled implementation request, follow the agreed direction without adding an approval round. For a narrow question, prototype only the uncertain interaction. Keep review-only work within its requested scope.
+A feature name alone leaves behavior open. Where the user or product brief already specifies behavior, implement it without adding an approval round. In unattended work, state assumptions and recommend a direction within the brief. Leave undecided choices open in the notes. For a narrow question, prototype only the uncertain interaction. Keep review-only work within its requested scope.
